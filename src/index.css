@@ -6,6 +6,7 @@
   --color-midnight-purple: #261144;
   --color-royal-violet: #7A1FFF;
   --color-electric-purple: #A64DFF;
+  --color-cosmic-magenta: #F000D8;
   --color-lavender: #E5D4FF;
   --color-champagne-gold: #F3D38A;
   --color-soft-white: #FFFFFF;
@@ -47,6 +48,15 @@
     0 24px 60px -15px rgba(10, 4, 22, 0.55),
     0 0 48px -10px rgba(166, 77, 255, 0.28),
     inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  transition: border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.glass-surface:hover {
+  border-color: rgba(240, 0, 216, 0.32);
+  box-shadow:
+    0 26px 64px -15px rgba(10, 4, 22, 0.6),
+    0 0 52px -8px rgba(240, 0, 216, 0.24),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
 }
 
 .glass-nav {

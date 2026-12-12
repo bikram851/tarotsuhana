@@ -75,7 +75,7 @@ export function Navbar() {
         <div className="flex items-center gap-3">
           <Link
             to="/book"
-            className="hidden rounded-full border border-[#E8C47A]/45 bg-gradient-to-r from-[#6500D9]/90 to-[#9200FF]/90 px-4 py-2 text-xs font-normal tracking-wider text-[#F5F2FA] shadow-[0_0_24px_rgba(146,0,255,0.45)] transition-all duration-300 hover:scale-[1.03] hover:shadow-[0_0_32px_rgba(146,0,255,0.7)] sm:inline-flex"
+            className="hidden rounded-full border border-[#E8C47A]/45 bg-gradient-to-r from-[#6500D9]/90 to-[#9200FF]/90 px-4 py-2 text-xs font-normal tracking-wider text-[#F5F2FA] shadow-[0_0_24px_rgba(146,0,255,0.45)] transition-all duration-300 hover:scale-[1.03] hover:border-[#F000D8]/65 hover:from-[#7A1FFF] hover:to-[#F000D8] hover:shadow-[0_0_32px_rgba(240,0,216,0.6)] sm:inline-flex"
           >
             Book a Reading
           </Link>

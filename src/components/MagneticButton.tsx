@@ -40,11 +40,11 @@ export function MagneticButton({
 
   const variantStyles = {
     primary:
-      'bg-gradient-to-r from-[#6500D9] to-[#9200FF] text-[#F5F2FA] border border-[#C9A7FF]/30 shadow-[0_10px_30px_-8px_rgba(146,0,255,0.65)] hover:shadow-[0_14px_38px_-4px_rgba(146,0,255,0.85)]',
+      'bg-gradient-to-r from-[#6500D9] via-[#9200FF] to-[#9200FF] text-[#F5F2FA] border border-[#C9A7FF]/35 shadow-[0_10px_30px_-8px_rgba(146,0,255,0.65)] hover:from-[#7A1FFF] hover:via-[#B814FF] hover:to-[#F000D8] hover:border-[#F000D8]/60 hover:shadow-[0_14px_40px_-4px_rgba(240,0,216,0.58)]',
     secondary:
-      'glass-pill text-[#F5F2FA] hover:border-[#E8C47A]/50 hover:bg-white/10 hover:shadow-[0_10px_28px_-8px_rgba(101,0,217,0.45)]',
+      'glass-pill text-[#F5F2FA] hover:border-[#F000D8]/55 hover:bg-white/14 hover:shadow-[0_10px_30px_-6px_rgba(240,0,216,0.38)]',
     ghost:
-      'text-[#C9A7FF] hover:text-[#F5F2FA] border border-transparent hover:border-white/15 hover:bg-white/5',
+      'text-[#E5D4FF] hover:text-white border border-transparent hover:border-[#F000D8]/35 hover:bg-[#F000D8]/10',
   }[variant]
 
   const content = (

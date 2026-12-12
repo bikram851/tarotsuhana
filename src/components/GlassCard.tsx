@@ -52,14 +52,14 @@ export function GlassCard({
       }
       transition={{ type: 'spring', stiffness: 260, damping: 24 }}
       style={tilt ? { transformPerspective: 1000 } : undefined}
-      className={`glass-surface relative overflow-hidden transition-colors duration-300 hover:border-white/25 ${className}`}
+      className={`glass-surface relative overflow-hidden transition-colors duration-300 hover:border-[#F000D8]/40 ${className}`}
     >
       {tilt && hovered && (
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 transition-opacity duration-300"
           style={{
-            background: `radial-gradient(420px circle at ${coords.gx}% ${coords.gy}%, rgba(201,167,255,0.14), transparent 60%)`,
+            background: `radial-gradient(420px circle at ${coords.gx}% ${coords.gy}%, rgba(240,0,216,0.16), rgba(166,77,255,0.12) 42%, transparent 68%)`,
           }}
         />
       )}

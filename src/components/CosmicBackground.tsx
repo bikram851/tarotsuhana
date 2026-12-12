@@ -35,7 +35,7 @@ export function CosmicBackground() {
       {/* Center-top soft lavender & champagne radiance */}
       <div className="absolute -top-24 left-1/4 h-[460px] w-[660px] rounded-full bg-[radial-gradient(circle,rgba(201,167,255,0.22)_0%,rgba(232,196,122,0.12)_45%,transparent_72%)] blur-3xl" />
 
-      {/* Mid-left bright amethyst radial aura */}
+      {/* Mid-left bright amethyst + subtle magenta radial aura */}
       <motion.div
         animate={
           prefersReducedMotion
@@ -43,7 +43,7 @@ export function CosmicBackground() {
             : { opacity: [0.42, 0.62, 0.42], scale: [1, 1.08, 1] }
         }
         transition={{ duration: 14, repeat: Infinity, ease: 'easeInOut', delay: 2 }}
-        className="absolute top-[34%] -left-44 h-[560px] w-[560px] rounded-full bg-[radial-gradient(circle,rgba(166,77,255,0.34)_0%,rgba(101,0,217,0.22)_45%,transparent_75%)] blur-3xl"
+        className="absolute top-[34%] -left-44 h-[560px] w-[560px] rounded-full bg-[radial-gradient(circle,rgba(240,0,216,0.16)_0%,rgba(166,77,255,0.28)_38%,rgba(101,0,217,0.2)_60%,transparent_75%)] blur-3xl"
       />
 
       {/* Bottom champagne gold + violet warm horizon */}

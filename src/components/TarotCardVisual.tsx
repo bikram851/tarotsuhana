@@ -95,7 +95,7 @@ export function TarotCardArtwork({
     <div
       className={`relative flex h-full w-full flex-col justify-between overflow-hidden rounded-[20px] border border-[#F3D38A]/55 bg-gradient-to-b from-[#2B154D]/95 via-[#1C0D36] to-[#120824] ${
         compact ? 'p-3.5' : 'p-5'
-      } shadow-[0_24px_60px_rgba(12,5,28,0.65),inset_0_0_32px_rgba(166,77,255,0.28)]`}
+      } shadow-[0_24px_60px_rgba(12,5,28,0.65),inset_0_0_32px_rgba(166,77,255,0.28)] transition-all duration-300 group-hover:border-[#F000D8]/65 group-hover:shadow-[0_24px_64px_rgba(240,0,216,0.28),inset_0_0_36px_rgba(240,0,216,0.2)]`}
     >
       {/* Inner gilded frame */}
       <div className="pointer-events-none absolute inset-2.5 rounded-[14px] border border-[#F3D38A]/30" />
