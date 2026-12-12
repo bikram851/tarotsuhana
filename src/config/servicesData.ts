@@ -20,7 +20,7 @@ export const TAROT_SERVICES: TarotService[] = [
     description:
       'Uncover the deeper emotional currents shaping your romantic life, soul connections, or partnership dynamics with compassionate clarity.',
     duration: '45 Minutes',
-    price: '$95',
+    price: '₹95',
     cardArcana: 'lovers',
     cardTitle: 'The Lovers',
     cardRoman: 'VI',
@@ -38,7 +38,7 @@ export const TAROT_SERVICES: TarotService[] = [
     description:
       'Gain strategic intuitive insight into career transitions, leadership opportunities, creative ventures, and financial alignment.',
     duration: '45 Minutes',
-    price: '$95',
+    price: '₹95',
     cardArcana: 'chariot',
     cardTitle: 'The Chariot',
     cardRoman: 'VII',
@@ -55,7 +55,7 @@ export const TAROT_SERVICES: TarotService[] = [
     description:
       'A reflective deep-dive spread designed to illuminate your current life chapter, inner strengths, and evolving personal path.',
     duration: '60 Minutes',
-    price: '$120',
+    price: '₹120',
     cardArcana: 'hermit',
     cardTitle: 'The Hermit',
     cardRoman: 'IX',
@@ -73,7 +73,7 @@ export const TAROT_SERVICES: TarotService[] = [
     description:
       'A concise, high-clarity session centered on one or two specific questions where you need grounded perspective and timing insight.',
     duration: '20 Minutes',
-    price: '$55',
+    price: '₹55',
     cardArcana: 'wheel',
     cardTitle: 'Wheel of Fortune',
     cardRoman: 'X',
@@ -90,7 +90,7 @@ export const TAROT_SERVICES: TarotService[] = [
     description:
       'An expansive reading covering love, career, well-being, and upcoming energetic themes across the months ahead.',
     duration: '60 Minutes',
-    price: '$125',
+    price: '₹125',
     cardArcana: 'star',
     cardTitle: 'The Star',
     cardRoman: 'XVII',
@@ -107,7 +107,7 @@ export const TAROT_SERVICES: TarotService[] = [
     description:
       'Connect with your higher intuition, release energetic stagnation, and receive gentle spiritual perspective during transformative phases.',
     duration: '50 Minutes',
-    price: '$110',
+    price: '₹110',
     cardArcana: 'moon',
     cardTitle: 'The Moon',
     cardRoman: 'XVIII',
