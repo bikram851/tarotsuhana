@@ -1,5 +1,5 @@
 import tarotAltarImg from '../assets/tarot-altar.jpg'
-import shahanaPortraitImg from '../assets/shahana-portrait.jpg'
+import suhanaPortraitImg from '../assets/suhana-portrait.jpg'
 
 export type BlogCategory =
   | 'All'
@@ -53,7 +53,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
       'How a relationship reading helps untangle unspoken feelings, attachment patterns, and timing with grace.',
     readTime: '5 min read',
     date: 'November 2026',
-    coverImage: shahanaPortraitImg,
+    coverImage: suhanaPortraitImg,
     content: [
       'Questions of the heart rarely have simple binary answers. Often, what we seek in a Love & Relationship reading is not a prediction, but clarity on our own emotional truth.',
       'By looking at mutual intentions, unspoken blocks, and the energetic foundation between two people, Tarot gently highlights where communication, patience, or healthy boundaries are needed.',
@@ -83,7 +83,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
       'Why stepping back from external noise is often the fastest path to inner clarity and renewed purpose.',
     readTime: '3 min read',
     date: 'October 2026',
-    coverImage: shahanaPortraitImg,
+    coverImage: suhanaPortraitImg,
     content: [
       'In a fast-moving world, stillness can feel unfamiliar. Yet The Hermit—one of Tarot’s most luminous cards—reminds us that wisdom rarely arrives in a rush.',
       'Taking space to ask honest questions about what you have outgrown creates room for authentic alignment. Clarity is not forced; it is uncovered.',

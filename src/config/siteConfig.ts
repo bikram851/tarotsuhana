@@ -1,6 +1,6 @@
 export const SITE_CONFIG = {
   brand: {
-    name: 'SHAHANA',
+    name: 'SUHANA',
     tagline: 'Personal Tarot Guidance & Spiritual Insights',
     profession: 'Professional Tarot Reader',
     experienceYears: 6,
@@ -10,16 +10,16 @@ export const SITE_CONFIG = {
     heroSubheading:
       'Discover clarity, embrace possibilities and explore the messages waiting within your tarot journey.',
     supportingHeadline:
-      'Every card tells a story. Every reading opens a possibility. Let Shahana guide you towards clarity, understanding and a deeper connection with yourself.',
+      'Every card tells a story. Every reading opens a possibility. Let Suhana guide you towards clarity, understanding and a deeper connection with yourself.',
     ctaPrimary: 'Book Your Reading',
     ctaSecondary: 'Discover My Journey',
   },
   contact: {
-    name: 'Shahana',
-    email: '[ADD SHAHANA\'S EMAIL ADDRESS]',
+    name: 'Suhana',
+    email: '[ADD SUHANA\'S EMAIL ADDRESS]',
     phoneOrWhatsapp: '[ADD PHONE / WHATSAPP NUMBER]',
     instagram: '[ADD INSTAGRAM PROFILE]',
-    instagramHandle: '@shahana.tarot',
+    instagramHandle: '@suhana.tarot',
     whatsappUrl: '#',
     location: 'Private Online & Worldwide Consultations',
     availability: 'By Appointment · Mon – Sat',

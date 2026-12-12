@@ -43,8 +43,8 @@ export async function submitBookingRequest(
   }
 
   try {
-    const existing = JSON.parse(localStorage.getItem('shahana_bookings') || '[]')
-    localStorage.setItem('shahana_bookings', JSON.stringify([record, ...existing]))
+    const existing = JSON.parse(localStorage.getItem('suhana_bookings') || '[]')
+    localStorage.setItem('suhana_bookings', JSON.stringify([record, ...existing]))
   } catch {
     // Ignore storage quota errors in private browsing
   }

@@ -23,7 +23,7 @@ export function Navbar() {
       }`}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-8">
-        {/* SHAHANA Wordmark */}
+        {/* SUHANA Wordmark */}
         <Link
           to="/"
           className="group flex items-center gap-2.5 text-[#F5F2FA] focus:outline-none"

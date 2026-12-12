@@ -138,7 +138,7 @@ export function BlogPage() {
                 {selectedArticle.title}
               </h2>
               <p className="mt-2 text-xs text-[#C9A7FF]/65">
-                By Shahana · {selectedArticle.date} · {selectedArticle.readTime}
+                By Suhana · {selectedArticle.date} · {selectedArticle.readTime}
               </p>
 
               <div className="mt-6 space-y-4 text-base font-light leading-relaxed text-[#F5F2FA]/90">

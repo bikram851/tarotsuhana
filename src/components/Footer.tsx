@@ -51,7 +51,7 @@ export function Footer() {
 
           <div>
             <p className="text-xs font-normal tracking-[0.2em] text-[#E8C47A] uppercase">
-              Connect with Shahana
+              Connect with Suhana
             </p>
             <div className="mt-4 space-y-2 text-sm font-light text-[#C9A7FF]/80">
               <p>Email: {SITE_CONFIG.contact.email}</p>

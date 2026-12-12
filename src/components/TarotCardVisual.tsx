@@ -102,7 +102,7 @@ export function TarotCardArtwork({
 
       <div className="relative z-10 flex items-center justify-between text-[10px] tracking-[0.26em] text-[#E8C47A]/85 uppercase">
         <span>{roman}</span>
-        <span>SHAHANA</span>
+        <span>SUHANA</span>
       </div>
 
       <div className="relative z-10 my-auto flex items-center justify-center">

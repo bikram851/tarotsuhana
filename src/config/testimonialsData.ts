@@ -10,7 +10,7 @@ export interface TestimonialItem {
 /**
  * Editable testimonials data structure.
  * Note: Per brand integrity guidelines, these entries are clearly marked
- * as sample placeholders until Shahana provides verified client feedback.
+ * as sample placeholders until Suhana provides verified client feedback.
  */
 export const TESTIMONIALS_DATA: TestimonialItem[] = [
   {
@@ -19,7 +19,7 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
     clientLabel: 'Sample Client Placeholder · London',
     readingType: 'Personal Growth & Life Guidance',
     quote:
-      'Placeholder testimonial: Shahana creates an extraordinarily calm, thoughtful space. Her reading helped me step back from overwhelm and see my next chapter with quiet confidence.',
+      'Placeholder testimonial: Suhana creates an extraordinarily calm, thoughtful space. Her reading helped me step back from overwhelm and see my next chapter with quiet confidence.',
     isSamplePlaceholder: true,
   },
   {
@@ -37,7 +37,7 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
     clientLabel: 'Sample Client Placeholder · Dubai',
     readingType: 'Love & Relationship Reading',
     quote:
-      'Placeholder testimonial: Shahana’s empathy and clarity made a difficult emotional crossroads feel understandable. I left the session feeling lighter and centered.',
+      'Placeholder testimonial: Suhana’s empathy and clarity made a difficult emotional crossroads feel understandable. I left the session feeling lighter and centered.',
     isSamplePlaceholder: true,
   },
   {
@@ -55,7 +55,7 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
     clientLabel: 'Sample Client Placeholder · Toronto',
     readingType: 'General Tarot Consultation',
     quote:
-      'Placeholder testimonial: Thoughtful, confidential, and empowering. Shahana guides you toward your own inner wisdom rather than telling you what to fear.',
+      'Placeholder testimonial: Thoughtful, confidential, and empowering. Suhana guides you toward your own inner wisdom rather than telling you what to fear.',
     isSamplePlaceholder: true,
   },
 ]

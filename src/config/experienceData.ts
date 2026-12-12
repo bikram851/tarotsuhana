@@ -46,7 +46,7 @@ export const EXPERIENCE_DATA = {
     },
     {
       year: 'Year 5 – 6',
-      title: 'SHAHANA — International Spiritual Guidance',
+      title: 'SUHANA — International Spiritual Guidance',
       description:
         'Bringing six years of seasoned intuition into a refined, modern consultation experience rooted in clarity and trust.',
     },

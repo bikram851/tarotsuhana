@@ -31,7 +31,7 @@ export function SuccessStoriesPage() {
           <p>
             <strong>Sample Layout Placeholders:</strong> These story cards use
             clearly labeled sample placeholders in an editable data file (
-            <code>src/config/testimonialsData.ts</code>) until Shahana adds
+            <code>src/config/testimonialsData.ts</code>) until Suhana adds
             verified client feedback.
           </p>
         </div>

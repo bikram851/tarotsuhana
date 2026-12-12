@@ -95,7 +95,7 @@ export function BookReadingPage() {
               Thank You, {confirmation.name}
             </h3>
             <p className="mx-auto mt-3 max-w-lg text-sm font-light leading-relaxed text-[#C9A7FF]/85">
-              Your consultation request with Shahana has been recorded. A
+              Your consultation request with Suhana has been recorded. A
               confirmation and session link will be shared with{' '}
               <span className="text-[#F5F2FA]">{confirmation.email}</span>.
             </p>
@@ -290,7 +290,7 @@ export function BookReadingPage() {
                   <textarea
                     id="client-questions"
                     rows={4}
-                    placeholder="Share any context or questions you would like Shahana to hold space for during your reading..."
+                    placeholder="Share any context or questions you would like Suhana to hold space for during your reading..."
                     value={questions}
                     onChange={(e) => setQuestions(e.target.value)}
                     className="mt-1.5 w-full rounded-2xl border border-white/15 bg-[#08060D]/70 px-4 py-3 text-sm text-[#F5F2FA] placeholder:text-white/30 focus:border-[#9200FF] focus:outline-none"
@@ -312,7 +312,7 @@ export function BookReadingPage() {
                 {selectedService.title}
               </h3>
               <p className="mt-1 text-xs text-[#C9A7FF]/75">
-                With Shahana · {selectedService.duration}
+                With Suhana · {selectedService.duration}
               </p>
 
               <div className="mt-6 space-y-2.5 border-y border-white/10 py-4 text-sm font-light">

@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { HeartHandshake, ShieldCheck, Sparkles } from 'lucide-react'
-import shahanaPortrait from '../assets/shahana-portrait.jpg'
+import suhanaPortrait from '../assets/suhana-portrait.jpg'
 import { GlassCard } from '../components/GlassCard'
 import { MagneticButton } from '../components/MagneticButton'
 import { SectionHeader } from '../components/SectionHeader'
@@ -11,8 +11,8 @@ export function AboutPage() {
   return (
     <div className="mx-auto max-w-7xl px-5 pt-32 pb-20 sm:px-8">
       <SectionHeader
-        eyebrow="About Shahana"
-        title="Meet Shahana"
+        eyebrow="About Suhana"
+        title="Meet Suhana"
         subtitle="Six years of dedicated Tarot practice—bridging intuition, empathy, and grounded spiritual perspective."
       />
 
@@ -28,8 +28,8 @@ export function AboutPage() {
           <GlassCard className="p-3">
             <div className="relative overflow-hidden rounded-[18px]">
               <img
-                src={shahanaPortrait}
-                alt="Shahana — Professional Tarot Reader"
+                src={suhanaPortrait}
+                alt="Suhana — Professional Tarot Reader"
                 loading="lazy"
                 className="aspect-[4/5] w-full object-cover"
               />
@@ -40,7 +40,7 @@ export function AboutPage() {
                     Professional Tarot Reader
                   </p>
                   <p className="mt-1 text-2xl font-extralight text-[#F5F2FA]">
-                    Shahana
+                    Suhana
                   </p>
                 </div>
                 <div className="glass-pill rounded-2xl px-4 py-2 text-center">
@@ -64,7 +64,7 @@ export function AboutPage() {
           <motion.div variants={fadeUpVariant}>
             <GlassCard className="p-7 sm:p-9">
               <p className="text-lg font-light leading-relaxed text-[#F5F2FA]/95 sm:text-xl">
-                With 6 years of experience in Tarot Reading, Shahana believes every
+                With 6 years of experience in Tarot Reading, Suhana believes every
                 individual deserves clarity, understanding and a space to explore
                 life&apos;s questions. Through thoughtful tarot guidance, she helps
                 people reflect on their journeys, relationships, career paths and
@@ -73,7 +73,7 @@ export function AboutPage() {
               <p className="mt-4 text-base font-light leading-relaxed text-[#C9A7FF]/80">
                 Every consultation is approached with quiet presence, deep respect
                 for your free will, and an unwavering commitment to emotional safety.
-                Rather than offering rigid predictions, Shahana translates the
+                Rather than offering rigid predictions, Suhana translates the
                 symbolism of the cards into clear, compassionate insight you can
                 actually apply.
               </p>

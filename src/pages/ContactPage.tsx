@@ -111,7 +111,7 @@ export function ContactPage() {
                   Message Received
                 </h3>
                 <p className="mt-2 max-w-md text-sm font-light text-[#C9A7FF]/80">
-                  Thank you for reaching out. Shahana will respond to your
+                  Thank you for reaching out. Suhana will respond to your
                   message with care.
                 </p>
                 <div className="mt-6">
@@ -195,7 +195,7 @@ export function ContactPage() {
                     required
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
-                    placeholder="How can Shahana support your journey?"
+                    placeholder="How can Suhana support your journey?"
                     className="mt-1.5 w-full rounded-2xl border border-white/15 bg-[#08060D]/70 px-4 py-3 text-sm text-[#F5F2FA] placeholder:text-white/30 focus:border-[#9200FF] focus:outline-none"
                   />
                 </div>

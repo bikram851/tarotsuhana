@@ -4,7 +4,7 @@ import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { ArrowRight, Compass, ShieldCheck, Sparkles, Star } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import shahanaPortrait from '../assets/shahana-portrait.jpg'
+import suhanaPortrait from '../assets/suhana-portrait.jpg'
 import { GlassCard } from '../components/GlassCard'
 import { MagneticButton } from '../components/MagneticButton'
 import { SectionHeader } from '../components/SectionHeader'
@@ -214,21 +214,21 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* MEET SHAHANA PREVIEW */}
+      {/* MEET SUHANA PREVIEW */}
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8">
         <GlassCard className="p-7 sm:p-12">
           <div className="grid items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-5">
               <div className="relative mx-auto max-w-sm overflow-hidden rounded-[20px] border border-[#E8C47A]/30">
                 <img
-                  src={shahanaPortrait}
-                  alt="Shahana — Professional Tarot Reader"
+                  src={suhanaPortrait}
+                  alt="Suhana — Professional Tarot Reader"
                   loading="lazy"
                   className="aspect-[4/5] w-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#08060D]/80 via-transparent to-transparent" />
                 <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs text-[#F5F2FA]">
-                  <span className="tracking-[0.2em] uppercase">Shahana</span>
+                  <span className="tracking-[0.2em] uppercase">Suhana</span>
                   <span className="rounded-full border border-[#E8C47A]/40 bg-[#08060D]/70 px-3 py-1 text-[#E8C47A]">
                     6 Years Experience
                   </span>
@@ -244,7 +244,7 @@ export function HomePage() {
                 Clarity Rooted in Six Years of Intuition &amp; Care
               </h2>
               <p className="mt-5 text-base font-light leading-relaxed text-[#C9A7FF]/85">
-                With 6 years of experience in Tarot Reading, Shahana believes every
+                With 6 years of experience in Tarot Reading, Suhana believes every
                 individual deserves clarity, understanding and a space to explore
                 life&apos;s questions. Through thoughtful tarot guidance, she helps
                 people reflect on their journeys, relationships, career paths and

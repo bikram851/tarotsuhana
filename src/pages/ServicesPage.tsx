@@ -13,7 +13,7 @@ export function ServicesPage() {
       <SectionHeader
         eyebrow="Tarot Services"
         title="Personal Tarot Readings"
-        subtitle="Each session is conducted one-on-one with Shahana—combining 6 years of intuitive craft with grounded, actionable clarity."
+        subtitle="Each session is conducted one-on-one with Suhana—combining 6 years of intuitive craft with grounded, actionable clarity."
       />
 
       <motion.div
