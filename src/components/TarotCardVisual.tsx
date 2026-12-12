@@ -163,31 +163,42 @@ export function InteractiveTarotCard({
         className="preserve-3d relative h-full w-full"
       >
         {/* Front Face */}
-        <div className="backface-hidden absolute inset-0">
+        <div
+          style={{ backfaceVisibility: 'hidden', WebkitBackfaceVisibility: 'hidden' }}
+          className="backface-hidden absolute inset-0"
+        >
           <TarotCardArtwork arcana={arcana} title={title} roman={roman} />
-          <span className="pointer-events-none absolute bottom-2 right-3 text-[9px] tracking-[0.18em] text-[#C9A7FF]/60 uppercase opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+          <span className="pointer-events-none absolute bottom-2 right-3 text-[9px] tracking-[0.18em] text-[#E5D4FF]/75 uppercase opacity-0 transition-opacity duration-300 group-hover:opacity-100">
             Tap to reveal
           </span>
         </div>
 
         {/* Back Face (Card Insight) */}
         <div
-          style={{ transform: 'rotateY(180deg)' }}
-          className="backface-hidden glass-surface absolute inset-0 flex flex-col justify-between border-[#E8C47A]/40 bg-gradient-to-b from-[#190725] to-[#08060D] p-5"
+          style={{
+            transform: 'rotateY(180deg)',
+            backfaceVisibility: 'hidden',
+            WebkitBackfaceVisibility: 'hidden',
+          }}
+          className="backface-hidden absolute inset-0 flex flex-col justify-between overflow-hidden rounded-[20px] border border-[#F3D38A]/65 bg-gradient-to-b from-[#2E1652] via-[#1E0D3A] to-[#130826] p-5 shadow-[0_24px_60px_rgba(10,4,22,0.85),0_0_36px_rgba(240,0,216,0.22),inset_0_0_24px_rgba(166,77,255,0.2)]"
         >
-          <div className="flex items-center justify-between text-[10px] tracking-[0.22em] text-[#E8C47A] uppercase">
+          <div className="pointer-events-none absolute inset-2.5 rounded-[14px] border border-[#F3D38A]/25" />
+
+          <div className="relative z-10 flex items-center justify-between text-[10px] font-medium tracking-[0.22em] text-[#F3D38A] uppercase">
             <span>{roman}</span>
             <span>Insight</span>
           </div>
-          <div>
-            <h4 className="mb-2 text-base font-light tracking-wide text-[#F5F2FA]">
+
+          <div className="relative z-10 my-auto">
+            <h4 className="mb-2.5 text-lg font-normal tracking-wide text-white">
               {title}
             </h4>
-            <p className="text-xs leading-relaxed text-[#C9A7FF]/90">
+            <p className="text-[13px] font-normal leading-relaxed text-[#F3EAFF]">
               {message}
             </p>
           </div>
-          <span className="text-[10px] tracking-[0.2em] text-[#E8C47A]/75 uppercase">
+
+          <span className="relative z-10 text-[10px] font-medium tracking-[0.2em] text-[#F3D38A]/90 uppercase">
             Tap to flip back
           </span>
         </div>

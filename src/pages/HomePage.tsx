@@ -152,7 +152,7 @@ export function HomePage() {
                   opacity: { duration: 0.8, delay: 0.25, ease: EASE_LUXURY },
                   y: { duration: 6, repeat: Infinity, ease: 'easeInOut' },
                 }}
-                className="absolute left-2 top-10 h-[250px] w-[165px] sm:left-4 sm:h-[290px] sm:w-[190px]"
+                className="absolute left-2 top-10 z-10 h-[250px] w-[165px] transition-all duration-300 hover:z-30 focus-within:z-30 sm:left-4 sm:h-[290px] sm:w-[190px]"
               >
                 <InteractiveTarotCard
                   arcana="moon"
@@ -175,7 +175,7 @@ export function HomePage() {
                   opacity: { duration: 0.8, delay: 0.35, ease: EASE_LUXURY },
                   y: { duration: 6.5, repeat: Infinity, ease: 'easeInOut', delay: 0.6 },
                 }}
-                className="absolute right-2 top-10 h-[250px] w-[165px] sm:right-4 sm:h-[290px] sm:w-[190px]"
+                className="absolute right-2 top-10 z-10 h-[250px] w-[165px] transition-all duration-300 hover:z-30 focus-within:z-30 sm:right-4 sm:h-[290px] sm:w-[190px]"
               >
                 <InteractiveTarotCard
                   arcana="lovers"
