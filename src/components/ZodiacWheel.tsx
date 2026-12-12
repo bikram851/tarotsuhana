@@ -20,9 +20,9 @@ export function ZodiacWheel({ className = '' }: ZodiacWheelProps) {
       >
         <defs>
           <radialGradient id="wheelGlow" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stopColor="#9200FF" stopOpacity="0.22" />
-            <stop offset="65%" stopColor="#6500D9" stopOpacity="0.06" />
-            <stop offset="100%" stopColor="#08060D" stopOpacity="0" />
+            <stop offset="0%" stopColor="#A64DFF" stopOpacity="0.34" />
+            <stop offset="65%" stopColor="#7A1FFF" stopOpacity="0.12" />
+            <stop offset="100%" stopColor="#140A24" stopOpacity="0" />
           </radialGradient>
         </defs>
 
@@ -32,8 +32,8 @@ export function ZodiacWheel({ className = '' }: ZodiacWheelProps) {
           cy="250"
           r="228"
           fill="none"
-          stroke="rgba(232, 196, 122, 0.26)"
-          strokeWidth="0.9"
+          stroke="rgba(243, 211, 138, 0.42)"
+          strokeWidth="1"
           strokeDasharray="4 6"
         />
         <circle
@@ -41,16 +41,16 @@ export function ZodiacWheel({ className = '' }: ZodiacWheelProps) {
           cy="250"
           r="198"
           fill="none"
-          stroke="rgba(201, 167, 255, 0.22)"
-          strokeWidth="0.9"
+          stroke="rgba(229, 212, 255, 0.36)"
+          strokeWidth="1"
         />
         <circle
           cx="250"
           cy="250"
           r="152"
           fill="none"
-          stroke="rgba(232, 196, 122, 0.2)"
-          strokeWidth="0.8"
+          stroke="rgba(243, 211, 138, 0.34)"
+          strokeWidth="0.9"
         />
         <circle
           cx="250"

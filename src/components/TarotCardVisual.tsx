@@ -93,12 +93,12 @@ export function TarotCardArtwork({
 }: TarotCardArtworkProps) {
   return (
     <div
-      className={`relative flex h-full w-full flex-col justify-between overflow-hidden rounded-[20px] border border-[#E8C47A]/35 bg-gradient-to-b from-[#190725]/95 via-[#0E0817] to-[#08060D] ${
+      className={`relative flex h-full w-full flex-col justify-between overflow-hidden rounded-[20px] border border-[#F3D38A]/55 bg-gradient-to-b from-[#2B154D]/95 via-[#1C0D36] to-[#120824] ${
         compact ? 'p-3.5' : 'p-5'
-      } shadow-[0_24px_60px_rgba(0,0,0,0.75),inset_0_0_28px_rgba(146,0,255,0.18)]`}
+      } shadow-[0_24px_60px_rgba(12,5,28,0.65),inset_0_0_32px_rgba(166,77,255,0.28)]`}
     >
       {/* Inner gilded frame */}
-      <div className="pointer-events-none absolute inset-2.5 rounded-[14px] border border-[#E8C47A]/20" />
+      <div className="pointer-events-none absolute inset-2.5 rounded-[14px] border border-[#F3D38A]/30" />
 
       <div className="relative z-10 flex items-center justify-between text-[10px] tracking-[0.26em] text-[#E8C47A]/85 uppercase">
         <span>{roman}</span>

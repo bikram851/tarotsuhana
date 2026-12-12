@@ -2,20 +2,20 @@
 
 @theme {
   --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --color-cosmic-black: #08060D;
-  --color-midnight-purple: #190725;
-  --color-royal-violet: #6500D9;
-  --color-electric-purple: #9200FF;
-  --color-lavender: #C9A7FF;
-  --color-champagne-gold: #E8C47A;
-  --color-soft-white: #F5F2FA;
+  --color-cosmic-black: #140A24;
+  --color-midnight-purple: #261144;
+  --color-royal-violet: #7A1FFF;
+  --color-electric-purple: #A64DFF;
+  --color-lavender: #E5D4FF;
+  --color-champagne-gold: #F3D38A;
+  --color-soft-white: #FFFFFF;
 }
 
 @layer base {
   html {
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-    background-color: #08060D;
-    color: #F5F2FA;
+    background-color: #140A24;
+    color: #FFFFFF;
     scroll-behavior: auto;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -23,8 +23,8 @@
 
   body {
     overflow-x: hidden;
-    background-color: #08060D;
-    color: #F5F2FA;
+    background-color: #140A24;
+    color: #FFFFFF;
   }
 
   h1, h2, h3, h4 {
@@ -32,29 +32,36 @@
   }
 }
 
-/* Apple-inspired Glassmorphism */
+/* Luminous Apple-inspired Glassmorphism */
 .glass-surface {
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
-  background: rgba(255, 255, 255, 0.055);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(24px) saturate(145%);
+  -webkit-backdrop-filter: blur(24px) saturate(145%);
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.13) 0%,
+    rgba(210, 175, 255, 0.075) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.22);
   border-radius: 24px;
-  box-shadow: 0 24px 60px -15px rgba(0, 0, 0, 0.65), 0 0 40px -12px rgba(101, 0, 217, 0.22);
+  box-shadow:
+    0 24px 60px -15px rgba(10, 4, 22, 0.55),
+    0 0 48px -10px rgba(166, 77, 255, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
 }
 
 .glass-nav {
-  backdrop-filter: blur(24px) saturate(160%);
-  -webkit-backdrop-filter: blur(24px) saturate(160%);
-  background: rgba(14, 9, 24, 0.72);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(24px) saturate(170%);
+  -webkit-backdrop-filter: blur(24px) saturate(170%);
+  background: rgba(30, 15, 56, 0.72);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 12px 36px rgba(10, 4, 22, 0.38);
 }
 
 .glass-pill {
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.11);
+  border: 1px solid rgba(255, 255, 255, 0.22);
 }
 
 /* Perspective helpers for 3D Tarot Cards */
