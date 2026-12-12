@@ -100,9 +100,9 @@ export function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -14 }}
             transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-            className="glass-surface mx-4 mt-3 overflow-hidden p-4 lg:hidden"
+            className="mx-4 mt-3 overflow-hidden rounded-3xl border border-white/20 bg-[#1B0D34]/95 p-4 shadow-[0_24px_64px_rgba(8,3,18,0.88),0_0_40px_rgba(240,0,216,0.18)] backdrop-blur-2xl lg:hidden"
           >
-            <nav className="flex flex-col gap-1" aria-label="Mobile navigation">
+            <nav className="flex flex-col gap-1.5" aria-label="Mobile navigation">
               {SITE_CONFIG.navigation.map((item) => {
                 const active = location.pathname === item.path
                 return (
@@ -110,10 +110,10 @@ export function Navbar() {
                     key={item.path}
                     to={item.path}
                     onClick={() => setMobileOpen(false)}
-                    className={`rounded-2xl px-4 py-3 text-sm font-light tracking-wide transition-colors ${
+                    className={`rounded-2xl px-4 py-3 text-sm font-normal tracking-wide transition-colors ${
                       active
-                        ? 'bg-white/10 text-[#F5F2FA]'
-                        : 'text-[#C9A7FF]/80 hover:bg-white/5 hover:text-[#F5F2FA]'
+                        ? 'border border-[#F000D8]/45 bg-[#7A1FFF]/35 text-white'
+                        : 'text-[#F3EAFF] hover:bg-[#F000D8]/15 hover:text-white'
                     }`}
                   >
                     {item.label}
@@ -123,7 +123,7 @@ export function Navbar() {
               <Link
                 to="/book"
                 onClick={() => setMobileOpen(false)}
-                className="mt-2 flex items-center justify-center rounded-2xl bg-gradient-to-r from-[#6500D9] to-[#9200FF] px-4 py-3 text-sm font-normal tracking-wide text-[#F5F2FA] shadow-[0_8px_24px_rgba(146,0,255,0.45)]"
+                className="mt-2 flex items-center justify-center rounded-2xl bg-gradient-to-r from-[#6500D9] to-[#9200FF] px-4 py-3 text-sm font-normal tracking-wide text-white shadow-[0_8px_24px_rgba(146,0,255,0.45)] transition-all hover:to-[#F000D8] hover:shadow-[0_8px_28px_rgba(240,0,216,0.55)]"
               >
                 Book a Reading
               </Link>
