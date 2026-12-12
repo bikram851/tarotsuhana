@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bikram851.github.io/tarotsuhana/sitemap.xml
